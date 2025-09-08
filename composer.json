@@ -1,0 +1,18 @@
+{
+    "name": "phk/app",
+    "autoload": {
+        "psr-4": {
+            "Libs\\": "_classes/Libs/",
+            "Helpers\\": "_classes/Helpers/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Phyohtetkyaw78",
+            "email": "phyohtetkyaw853@gmial.com"
+        }
+    ],
+    "require": {
+        "fakerphp/faker": "^1.24"
+    }
+}
